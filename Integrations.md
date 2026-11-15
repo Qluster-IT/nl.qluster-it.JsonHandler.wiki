@@ -4,11 +4,19 @@
 
 ## Contents
 
+- [App-specific guides](#app-specific-guides)
 - [Storage and privacy](#storage-and-privacy)
 - [HTTP and MQTT data](#http-and-mqtt-data)
 - [FTP file lists](#ftp-file-lists)
 - [Better Logic Library](#better-logic-library)
 - [HomeyScript](#homeyscript)
+
+## App-specific guides
+
+- [FTP Client](App-FTP-Client): supply file lists for a collection loop.
+- [Device Capabilities](App-Device-Capabilities): display the loop's images on an AVD.
+- [Better Logic Library](App-Better-Logic-Library): store JSON between runs.
+- [HomeyScript](App-HomeyScript): pass a built JSON object into a script.
 
 ## Storage and privacy
 

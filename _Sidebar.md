@@ -2,16 +2,22 @@
 
 - [Home](Home)
 - [Getting started](Getting-Started)
-- [Devices](Devices)
-- [JSON basics](JSON-Basics)
+- [Flows](Flows)
+    - [Triggers](Flows-Triggers)
+    - [Actions](Flows-Actions)
 - [Examples](Examples)
-- [Paths and behavior](Paths-and-Behavior)
-- [Looping](Looping)
-- [Integrations](Integrations)
 - [Troubleshooting](Troubleshooting)
 
-## Flow cards
+## Guides
 
-- [All cards](Flows)
-- [Triggers](Flows-Triggers)
-- [Actions](Flows-Actions)
+- [JSON basics](JSON-Basics)
+    - [Paths and behavior](Paths-and-Behavior)
+    - [Looping](Looping)
+
+## Integrations
+
+- [Integration and storage overview](Integrations)
+    - [FTP Client](App-FTP-Client)
+    - [Device Capabilities](App-Device-Capabilities)
+    - [Better Logic Library](App-Better-Logic-Library)
+    - [HomeyScript](App-HomeyScript)
